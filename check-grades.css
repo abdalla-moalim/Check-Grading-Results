@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(40, 148, 146);
+    margin: 0;
+    padding: 20px;
+    font-size: large;
+    font-weight: 500;
+
+}
+
+button {
+    background-color: hsl(350, 81%, 59%);
+    color: rgb(21, 2, 2);
+    border-radius: 15px;
+    padding: 15px 20px;
+    cursor: pointer;
+    border: none;
+    font-size: medium; 
+    font-weight: 500;
+}
